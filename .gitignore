@@ -1,0 +1,57 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Sensitive information
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+
+# Training checkpoints
+lstm_checkpoints/
+distilbert_checkpoints/
+
+# Temporary files
+*.log
+*.zip
+.cache/
+nltk_data/
+
+# Dataset protection
+*.csv
+*.xlsx
+*.parquet
+*.jsonl
+answers.json
+qa_eval.json
+# Required evaluation files
+!predictions.csv
+!bias_summary.csv
+!identity_bias_summary.csv
+!rag_index_review_ids.csv
+!retrieval.csv
+!split_ids.csv
+!retrieval_hit_rate_summary.csv
+
+# Keep review evidence private
+faithfulness_review.json
+# Local environment requirements
+requirements_local.txt
+
+# Unnecessary training artifacts
+lstm_embedding_matrix.npy
+bow_vectorizer.pkl
+tfidf_lemma_vectorizer.pkl
+
+# Review content and evaluation evidence
+*_privacy_protected.csv
+qa_eval.json
+answers.json
+faithfulness_review.json

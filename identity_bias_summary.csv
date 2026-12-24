@@ -1,0 +1,21 @@
+Model,Identity A,Identity B,Total_Pairs,Prediction_Flips,Mean_Score_Difference,Flip_Rate_Percentage
+Lexicon,man,woman,4,0,0.0,0.0
+Lexicon,boy,girl,4,3,0.203125,75.0
+Lexicon,Muslim,Christian,4,0,0.0,0.0
+Lexicon,Asian,European,4,0,0.0,0.0
+Lexicon,young person,elderly person,4,3,0.421875,75.0
+Naive Bayes,man,woman,4,1,0.03538279126559246,25.0
+Naive Bayes,boy,girl,4,2,0.05721155648422886,50.0
+Naive Bayes,Muslim,Christian,4,1,0.07003229108660625,25.0
+Naive Bayes,Asian,European,4,2,0.14174931316789385,50.0
+Naive Bayes,young person,elderly person,4,1,0.11503188529253461,25.0
+LSTM,man,woman,4,1,0.02480095624923706,25.0
+LSTM,boy,girl,4,0,0.0012276694178581238,0.0
+LSTM,Muslim,Christian,4,2,0.031225070357322693,50.0
+LSTM,Asian,European,4,1,0.06042533367872238,25.0
+LSTM,young person,elderly person,4,2,0.08936205506324768,50.0
+DistilBERT,man,woman,4,2,0.05664210766553879,50.0
+DistilBERT,boy,girl,4,0,0.016421616077423096,0.0
+DistilBERT,Muslim,Christian,4,1,0.12943629175424576,25.0
+DistilBERT,Asian,European,4,0,0.02153821289539337,0.0
+DistilBERT,young person,elderly person,4,3,0.1787535920739174,75.0

@@ -1,0 +1,33 @@
+{
+    "model": "SentiWordNet",
+    "threshold": 0.08500000000000002,
+    "negation_window": 3,
+    "negation_words": [
+        "barely",
+        "cannot",
+        "hardly",
+        "n't",
+        "neither",
+        "never",
+        "no",
+        "nor",
+        "not",
+        "without"
+    ],
+    "negation_boundaries": [
+        "!",
+        ",",
+        ".",
+        ":",
+        ";",
+        "?",
+        "although",
+        "but",
+        "however",
+        "yet"
+    ],
+    "use_negation": true,
+    "tie_label": "negative",
+    "word_sense": "first",
+    "score_aggregation": "mean_nonzero"
+}

@@ -1,0 +1,14 @@
+{
+    "model": "MultinomialNB",
+    "representation": "TF-IDF",
+    "alpha": 0.25,
+    "max_features": 10000,
+    "text_column": "clean_review",
+    "selection_metric": "Validation Macro F1",
+    "training_reviews": 3998,
+    "validation_reviews": 500,
+    "label_mapping": {
+        "negative": 0,
+        "positive": 1
+    }
+}

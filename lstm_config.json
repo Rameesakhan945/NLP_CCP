@@ -1,0 +1,35 @@
+{
+    "model": "LSTM + Word2Vec",
+    "text_column": "clean_review",
+    "vocabulary_size": 21354,
+    "embedding_dimension": 100,
+    "maximum_sequence_length": 320,
+    "padding": "post",
+    "truncation": "post",
+    "padding_index": 0,
+    "unknown_word_index": 1,
+    "embedding_trainable": false,
+    "mask_zero": true,
+    "lstm_units": 64,
+    "dropout": 0.3,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "loss": "binary_crossentropy",
+    "batch_size": 64,
+    "maximum_epochs": 10,
+    "early_stopping_patience": 2,
+    "checkpoint_selection": "validation_loss",
+    "classification_threshold": 0.5,
+    "random_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "best_seed": 2026,
+    "best_epoch": 2,
+    "seed_selection_metric": "Validation Macro F1",
+    "label_mapping": {
+        "negative": 0,
+        "positive": 1
+    }
+}
